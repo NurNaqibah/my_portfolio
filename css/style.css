@@ -1,0 +1,376 @@
+/* ==========================================================================
+   1. PENETAPAN ASAS & PALET WARNA (FORMAL & PREMIUM)
+   ========================================================================== */
+:root {
+    --bg-primary: #0f1115;      /* Hitam premium/charcoal */
+    --bg-secondary: #161920;    /* Hitam kad/sekatan */
+    --accent-color: #d4af37;    /* Warna Emas/Gold (Simbol kualiti/anugerah) */
+    --text-main: #f3f4f6;       /* Putih lembut untuk teks */
+    --text-muted: #9ca3af;      /* Kelabu lembut untuk info sekunder */
+    --font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--bg-primary);
+    color: var(--text-main);
+    font-family: var(--font-family);
+    line-height: 1.6;
+}
+
+/* ==========================================================================
+   2. NAVIGASI (HEADER)
+   ========================================================================== */
+header {
+    background-color: rgba(22, 25, 32, 0.95);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 1px solid rgba(212, 175, 55, 0.2);
+    backdrop-filter: blur(10px);
+}
+
+.logo {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: var(--text-main);
+    letter-spacing: 1px;
+}
+
+header .logo span {
+    color: var(--accent-color);
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+nav ul li a {
+    color: var(--text-muted);
+    text-decoration: none;
+    font-size: 0.95rem;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+nav ul li a:hover, nav ul li a.active {
+    color: var(--accent-color);
+    border-bottom: 2px solid var(--accent-color);
+    padding-bottom: 5px;
+}
+
+/* ==========================================================================
+   3. HALAMAN UTAMA (INDEX HERO & SKILLS)
+   ========================================================================== */
+.hero-section {
+    min-height: 70vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 0 20px;
+    background: linear-gradient(rgba(15, 17, 21, 0.8), rgba(15, 17, 21, 0.95)), 
+                radial-gradient(circle at top right, rgba(212, 175, 55, 0.15), transparent);
+}
+
+.hero-text h1 {
+    font-size: 3rem;
+    font-weight: 800;
+    margin-bottom: 10px;
+    letter-spacing: -1px;
+}
+
+.hero-text h2 {
+    font-size: 1.5rem;
+    color: var(--accent-color);
+    font-weight: 400;
+    margin-bottom: 25px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.hero-text p {
+    max-width: 700px;
+    margin: 0 auto 35px auto;
+    color: var(--text-muted);
+    font-size: 1.1rem;
+}
+
+/* Butang Formal */
+.hero-buttons {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.btn {
+    padding: 12px 28px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.btn-primary {
+    background-color: var(--accent-color);
+    color: #000;
+}
+
+.btn-primary:hover {
+    background-color: #fff;
+    color: #000;
+    box-shadow: 0 5px 15px rgba(212, 175, 55, 0.3);
+}
+
+.btn-secondary {
+    border: 1px solid var(--text-muted);
+    color: var(--text-main);
+}
+
+.btn-secondary:hover {
+    border-color: var(--accent-color);
+    color: var(--accent-color);
+}
+
+/* Ringkasan Kepakaran (Grid) */
+.skills-summary {
+    padding: 60px 8%;
+    background-color: var(--bg-secondary);
+}
+
+.skills-summary h2 {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 40px;
+    position: relative;
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.skill-card {
+    background-color: var(--bg-primary);
+    padding: 30px;
+    border-radius: 6px;
+    border-top: 3px solid transparent;
+    transition: all 0.3s ease;
+}
+
+.skill-card:hover {
+    transform: translateY(-5px);
+    border-top-color: var(--accent-color);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+}
+
+.skill-card h3 {
+    margin-bottom: 15px;
+    font-size: 1.2rem;
+    color: var(--text-main);
+}
+
+.skill-card p {
+    color: var(--text-muted);
+    font-size: 0.95rem;
+}
+
+/* ==========================================================================
+   4. HALAMAN BIODATA (ABOUT)
+   ========================================================================== */
+.about-container {
+    padding: 60px 15%;
+}
+
+.about-container h1 {
+    font-size: 2.5rem;
+    margin-bottom: 30px;
+    border-bottom: 2px solid var(--accent-color);
+    padding-bottom: 10px;
+    display: inline-block;
+}
+
+.about-content h3 {
+    color: var(--accent-color);
+    margin: 25px 0 10px 0;
+    font-size: 1.3rem;
+}
+
+.about-content p {
+    color: var(--text-main);
+    margin-bottom: 15px;
+    text-align: justify;
+}
+
+.about-content ul {
+    margin-left: 20px;
+    margin-bottom: 20px;
+}
+
+.about-content ul li {
+    margin-bottom: 8px;
+    color: var(--text-muted);
+}
+
+hr {
+    border: 0;
+    height: 1px;
+    background: rgba(156, 163, 175, 0.2);
+    margin: 30px 0;
+}
+
+/* ==========================================================================
+   5. HALAMAN PORTFOLIO / BLOG
+   ========================================================================== */
+.blog-container {
+    padding: 60px 12%;
+}
+
+.blog-container h1 {
+    font-size: 2.5rem;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.blog-subtitle {
+    text-align: center;
+    color: var(--text-muted);
+    margin-bottom: 50px;
+}
+
+.blog-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.blog-card {
+    background-color: var(--bg-secondary);
+    padding: 40px;
+    border-radius: 8px;
+    border-left: 4px solid var(--accent-color);
+}
+
+.blog-meta {
+    font-size: 0.85rem;
+    color: var(--accent-color);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+}
+
+.blog-card h2 {
+    margin-bottom: 15px;
+    font-size: 1.6rem;
+}
+
+.blog-card p {
+    color: var(--text-muted);
+    margin-bottom: 15px;
+}
+
+.blog-card h3 {
+    font-size: 1.1rem;
+    color: var(--text-main);
+    margin-bottom: 5px;
+}
+
+/* ==========================================================================
+   6. HALAMAN CONTACT
+   ========================================================================== */
+.contact-container {
+    padding: 60px 20%;
+    text-align: center;
+}
+
+.contact-container h1 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+.contact-container p {
+    color: var(--text-muted);
+    margin-bottom: 40px;
+}
+
+.contact-details {
+    background-color: var(--bg-secondary);
+    padding: 40px;
+    border-radius: 8px;
+    text-align: left;
+    max-width: 600px;
+    margin: 0 auto;
+    border: 1px solid rgba(212, 175, 55, 0.1);
+}
+
+.contact-details p {
+    color: var(--text-main);
+    margin-bottom: 20px;
+    font-size: 1.05rem;
+}
+
+.contact-details a {
+    color: var(--accent-color);
+    text-decoration: none;
+}
+
+.contact-details a:hover {
+    text-decoration: underline;
+}
+
+/* ==========================================================================
+   7. FOOTER
+   ========================================================================== */
+footer {
+    text-align: center;
+    padding: 30px;
+    background-color: var(--bg-primary);
+    color: var(--text-muted);
+    font-size: 0.85rem;
+    border-top: 1px solid rgba(156, 163, 175, 0.1);
+}
+
+/* ==========================================================================
+   8. RESPONSIVE DESIGN (UNTUK HANDPHONE)
+   ========================================================================== */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px;
+    }
+    
+    nav ul {
+        gap: 15px;
+    }
+
+    .hero-text h1 {
+        font-size: 2.2rem;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .about-container, .blog-container, .contact-container {
+        padding: 40px 5%;
+    }
+}
