@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact | Nur Naqibah 'Adilah</title>
+    <title>Nur Naqibah 'Adilah | Contact</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <link rel="stylesheet" href="css/style.css">
 </head>
@@ -12,20 +12,14 @@
     <aside id="sidebar">
         <img src="images/profile.jpeg" alt="Nur Naqibah 'Adilah" class="profile-img">
         <h1>Nur Naqibah 'Adilah</h1>
-      <div class="sidebar-social">
-            <a href="https://www.linkedin.com/in/naqibah-nasir-8a6845368?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" title="LinkedIn">
-                <i class="fab fa-linkedin-in"></i>
-            </a>
-            <a href="https://www.instagram.com/nqbhnasir_?igsh=MXVqdXljbXMzdWNwNQ==" target="_blank" title="Instagram">
-                <i class="fab fa-instagram"></i>
-            </a>
-            <a href="https://www.facebook.com/share/1BgFNshGGV/" target="_blank" title="Facebook">
-                <i class="fab fa-facebook-f"></i>
-            </a>
-            <a href="mailto:nurnqbh@gmail.com" title="Email">
-                <i class="fas fa-envelope"></i>
-            </a>
+        
+        <div class="sidebar-social">
+            <a href="https://www.linkedin.com/in/naqibah-nasir-8a6845368?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="https://www.instagram.com/nqbhnasir_?igsh=MXVqdXljbXMzdWNwNQ==" target="_blank" title="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.facebook.com/share/1BgFNshGGV/" target="_blank" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="mailto:nurnqbh@gmail.com" title="Email"><i class="fas fa-envelope"></i></a>
         </div>
+
         <nav class="nav-menu">
             <ul>
                 <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
@@ -35,40 +29,60 @@
                 <li><a href="contact.html" class="active"><i class="fas fa-envelope"></i> Contact</a></li>
             </ul>
         </nav>
+
         <div class="sidebar-footer">
             <p>&copy; 2026 NaqibahMedia.<br>Built for CSD34203.</p>
         </div>
     </aside>
 
-    <main class="main-content">
-        <section id="contact">
-            <h2 class="section-title">Contact</h2>
+    <main class="main-content contact-luxury-page">
+        <section class="contact-split-container">
             
-            <div class="contact-info-box">
-                <div class="info-row">
-                    <div class="info-icon"><i class="fas fa-map-marker-alt"></i></div>
-                    <div class="info-text">
-                        <h4>Location</h4>
-                        <p>Kota Bharu, Kelantan, Malaysia [cite: 70]</p>
+            <div class="contact-left-panel">
+                <span class="contact-number-hint">(05)</span>
+                <h2 class="contact-main-title">Contact Me</h2>
+                <p class="contact-subtitle">Let's work together and create beautiful designs.</p>
+                
+                <div class="contact-gold-card">
+                    <div class="gold-card-row">
+                        <span class="gold-card-label">Email:</span>
+                        <a href="mailto:nurnqbh@gmail.com" class="gold-card-value">nurnqbh@gmail.com</a>
                     </div>
-                </div>
-
-                <div class="info-row">
-                    <div class="info-icon"><i class="fas fa-envelope"></i></div>
-                    <div class="info-text">
-                        <h4>Email</h4>
-                        <p><a href="mailto:nurnqbh@gmail.com">nurnqbh@gmail.com</a></p>
+                    <div class="gold-card-row">
+                        <span class="gold-card-label">Phone:</span>
+                        <a href="tel:01119951572" class="gold-card-value">011-19951572</a>
                     </div>
-                </div>
-
-                <div class="info-row">
-                    <div class="info-icon"><i class="fab fa-linkedin"></i></div>
-                    <div class="info-text">
-                        <h4>LinkedIn</h4>
-                        <p><a href="https://linkedin.com/in/naqibah-nasir" target="_blank">linkedin.com/in/naqibah-nasir</a></p>
+                    <div class="gold-card-row">
+                        <span class="gold-card-label">Location:</span>
+                        <span class="gold-card-value">Kota Bharu, Kelantan</span>
                     </div>
                 </div>
             </div>
+
+            <div class="contact-right-panel">
+                <form class="contact-minimal-form" action="#" method="POST">
+                    <div class="form-group-minimal">
+                        <input type="text" id="name" placeholder="Name" required>
+                    </div>
+                    
+                    <div class="form-group-minimal">
+                        <input type="tel" id="phone" placeholder="Phone">
+                    </div>
+                    
+                    <div class="form-group-minimal">
+                        <input type="email" id="email" placeholder="Email" required>
+                    </div>
+                    
+                    <div class="form-group-minimal">
+                        <textarea id="message" rows="3" placeholder="More Information" required></textarea>
+                    </div>
+                    
+                    <div class="form-submit-wrapper">
+                        <button type="submit" class="contact-submit-btn">Send</button>
+                    </div>
+                </form>
+            </div>
+
         </section>
     </main>
 
