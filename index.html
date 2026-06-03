@@ -3,59 +3,169 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nur Naqibah 'Adilah | Digital Portfolio</title>
+    <title>Nur Naqibah 'Adilah | Home</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-    <header>
-        <div class="logo">🎨 Naqibah<span>Media</span></div>
-        <nav>
+    <aside id="sidebar">
+        <img src="images/profile.jpeg" alt="Nur Naqibah 'Adilah" class="profile-img">
+        <h1>Nur Naqibah 'Adilah</h1>
+        
+        <div class="sidebar-social">
+            <a href="https://linkedin.com/in/naqibah-nasir" target="_blank" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="https://instagram.com/username_awak" target="_blank" title="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="https://facebook.com/username_awak" target="_blank" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="mailto:nurnqbh@gmail.com" title="Email"><i class="fas fa-envelope"></i></a>
+        </div>
+
+        <nav class="nav-menu">
             <ul>
-                <li><a href="index.html" class="active">Home</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="blog.html">Blog</a></li>
-                <li><a href="contact.html">Contact</a></li>
+                <li><a href="index.html" class="active"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="about.html"><i class="fas fa-user"></i> About Me</a></li>
+                <li><a href="resume.html"><i class="fas fa-file-alt"></i> Resume</a></li>
+                <li><a href="blog.html"><i class="fas fa-newspaper"></i> Articles</a></li>
+                <li><a href="contact.html"><i class="fas fa-envelope"></i> Contact</a></li>
             </ul>
         </nav>
-    </header>
 
-    <main>
-        <section class="hero-section">
-            <div class="hero-text">
-                <h1>Hi, I am Nur Naqibah 'Adilah 👋</h1>
-                <h2>Informatics Media Student & Digital Creator</h2>
-                <p>Welcome to my digital e-portfolio. I am a final-year <strong>Informatics Media student at UniSZA</strong> passionate about UI/UX design, 3D animation, and crafting impactful digital content.</p>
+        <div class="sidebar-footer">
+            <p>&copy; 2026 NaqibahMedia.<br>Built for CSD34203.</p>
+        </div>
+    </aside>
+
+    <main class="main-content">
+        
+        <section id="hero" class="hero-wrapper">
+            <h2>Nur Naqibah 'Adilah</h2>
+            <p>I am a final-year student majoring in <span>Informatics Media</span> at UniSZA.</p>
+            <div class="scroll-hint">
+                <p>Scroll Down to View Portfolio <i class="fas fa-chevron-down"></i></p>
+            </div>
+        </section>
+
+        <section id="portfolio-section">
+            <h2 class="section-title">My Creative Portfolio</h2>
+            
+            <div class="portfolio-container">
                 
-                <div class="hero-buttons">
-                    <a href="about.html" class="btn btn-primary">Discover More About Me</a>
-                    <a href="blog.html" class="btn btn-secondary">View Projects & Blog</a>
-                </div>
+                <details class="portfolio-card-dropdown" open>
+                    <summary class="portfolio-summary-header">
+                        <div class="card-left-info">
+                            <span class="category-tag">DESIGN PORTFOLIO</span>
+                            <h3>UI/UX & Graphic Design</h3>
+                            <p class="click-to-toggle"><i class="fas fa-images"></i> Click to toggle work samples</p>
+                        </div>
+                        <i class="fas fa-chevron-down arrow-toggle"></i>
+                    </summary>
+                    <div class="portfolio-dropdown-content">
+                        <hr class="dropdown-divider">
+                        <div class="work-gallery">
+                            <div class="gallery-item">
+                                <img src="images/graphic1.jpg" alt="UI/UX Design Mockup 1">
+                                <p class="img-caption">Interface Mockup Design</p>
+                            </div>
+                            <div class="gallery-item">
+                                <img src="images/graphic2.jpg" alt="Graphic Design Poster">
+                                <p class="img-caption">Visual Poster Concept</p>
+                            </div>
+                            <div class="gallery-item">
+                                <img src="images/graphic3.jpg" alt="Logo Identity Design">
+                                <p class="img-caption">Brand Identity & Typography</p>
+                            </div>
+                        </div>
+                        <div class="canva-btn-wrapper">
+                            <a href="https://canva.link/ek7p2b76jgrfyhx" target="_blank" class="canva-site-btn">
+                                <i class="fas fa-external-link-alt"></i> View in Canva Site
+                            </a>
+                        </div>
+                    </div>
+                </details>
+
+                <details class="portfolio-card-dropdown" style="margin-top: 25px;">
+                    <summary class="portfolio-summary-header">
+                        <div class="card-left-info">
+                            <span class="category-tag">3D PRODUCTION</span>
+                            <h3>3D Asset & Animation</h3>
+                            <p class="click-to-toggle"><i class="fas fa-cubes"></i> Click to view assets & video</p>
+                        </div>
+                        <i class="fas fa-chevron-down arrow-toggle"></i>
+                    </summary>
+                    <div class="portfolio-dropdown-content">
+                        <hr class="dropdown-divider">
+                        
+                        <div class="work-gallery">
+                            <div class="gallery-item">
+                                <img src="images/3d-asset1.jpg" alt="3D Modeling">
+                                <p class="img-caption">3D Modeling</p>
+                            </div>
+                            <div class="gallery-item">
+                                <img src="images/3d-asset2.jpg" alt="3D Animation">
+                                <p class="img-caption">3D Animation</p>
+                            </div>
+                        </div>
+
+                        <div class="video-embed-list" style="margin-top: 25px;">
+                            <div class="video-item">
+                                <p class="video-label"><i class="fab fa-youtube"></i> 3D Animation - Group Project:</p>
+                                <div class="video-responsive-container">
+                                    <iframe src="https://www.youtube.com/embed/KprxuE1EbSo" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                                </div>
+                            </div>
+
+                            <div class="video-item" style="margin-top: 20px;">
+                                <p class="video-label"><i class="fab fa-youtube"></i> 3D Animation - Individual Project:</p>
+                                <div class="video-responsive-container">
+                                    <iframe src="https://www.youtube.com/embed/h8YMjNX1cws" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </details>
+
+                <details class="portfolio-card-dropdown" style="margin-top: 25px;">
+                    <summary class="portfolio-summary-header">
+                        <div class="card-left-info">
+                            <span class="category-tag">AUDIO TECHNOLOGY</span>
+                            <h3>Digital Audio & Technology</h3>
+                            <p class="click-to-toggle"><i class="fas fa-microphone-lines"></i> Click to view productions</p>
+                        </div>
+                        <i class="fas fa-chevron-down arrow-toggle"></i>
+                    </summary>
+                    <div class="portfolio-dropdown-content">
+                        <hr class="dropdown-divider">
+                        
+                        <div class="work-gallery">
+                            <div class="gallery-item" style="padding: 15px; text-align: left; background-color: rgba(0, 0, 0, 0.15);">
+                                <h4 style="color: #ffffff; font-size: 1.1rem; margin-bottom: 8px;"><i class="fas fa-users"></i> Group Project</h4>
+                                <p style="color: var(--text-gray); font-size: 0.85rem; margin-bottom: 15px;">Digital Audio production and multimedia technology assignment by our team.</p>
+                                <div class="canva-btn-wrapper" style="margin-top: 0;">
+                                    <a href="https://vt.tiktok.com/ZSxoFG3jo/" target="_blank" class="canva-site-btn" style="border-color: #00f2fe; color: #ffffff; background-color: rgba(0, 242, 254, 0.05);">
+                                        <i class="fab fa-tiktok" style="color: #00f2fe;"></i> Watch Group Video
+                                    </a>
+                                </div>
+                            </div>
+
+                            <div class="gallery-item" style="padding: 15px; text-align: left; background-color: rgba(0, 0, 0, 0.15);">
+                                <h4 style="color: #ffffff; font-size: 1.1rem; margin-bottom: 8px;"><i class="fas fa-user"></i> Individual Project</h4>
+                                <p style="color: var(--text-gray); font-size: 0.85rem; margin-bottom: 15px;">Solo Digital Audio technology submission showcasing audio editing skillsets.</p>
+                                <div class="canva-btn-wrapper" style="margin-top: 0;">
+                                    <a href="https://vt.tiktok.com/ZSxoYDAMD/" target="_blank" class="canva-site-btn" style="border-color: #fe0979; color: #ffffff; background-color: rgba(254, 9, 121, 0.05);">
+                                        <i class="fab fa-tiktok" style="color: #fe0979;"></i> Watch Solo Video
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </details>
+
             </div>
         </section>
 
-        <section class="skills-summary">
-            <h2>What I Do ✨</h2>
-            <div class="skills-grid">
-                <div class="skill-card">
-                    <h3>🎨 UI/UX & Graphic Design</h3>
-                    <p>Designing user-centered interfaces using Unity and crafting unique logo identities, marketing posters, and vector illustrations.</p>
-                </div>
-                <div class="skill-card">
-                    <h3>🎬 3D Production & Animation</h3>
-                    <p>Experienced in the end-to-end 3D production pipeline including character modeling, texturing, rigging, and animation using Maya and Blender.</p>
-                </div>
-                <div class="skill-card">
-                    <h3>📱 AR/VR Development</h3>
-                    <p>Building interactive digital experiences and immersive environments through Augmented Reality (AR) and Virtual Reality (VR) applications in Unity.</p>
-                </div>
-            </div>
-        </section>
     </main>
-
-    <footer>
-        <p>&copy; 2026 Nur Naqibah 'Adilah. Built with ❤️ for CSD34203.</p>
-    </footer>
 
 </body>
 </html>

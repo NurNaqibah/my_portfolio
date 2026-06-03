@@ -3,53 +3,118 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Blog & Projects | Nur Naqibah 'Adilah</title>
+    <title>Articles | Nur Naqibah 'Adilah</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-    <header>
-        <div class="logo">🎨 Naqibah<span>Media</span></div>
-        <nav>
+    <aside id="sidebar">
+        <img src="images/profile.jpeg" alt="Nur Naqibah 'Adilah" class="profile-img">
+        <h1>Nur Naqibah 'Adilah</h1>
+         <div class="sidebar-social">
+            <a href="https://www.linkedin.com/in/naqibah-nasir-8a6845368?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" title="LinkedIn">
+                <i class="fab fa-linkedin-in"></i>
+            </a>
+            <a href="https://www.instagram.com/nqbhnasir_?igsh=MXVqdXljbXMzdWNwNQ==" target="_blank" title="Instagram">
+                <i class="fab fa-instagram"></i>
+            </a>
+            <a href="https://www.facebook.com/share/1BgFNshGGV/" target="_blank" title="Facebook">
+                <i class="fab fa-facebook-f"></i>
+            </a>
+            <a href="mailto:nurnqbh@gmail.com" title="Email">
+                <i class="fas fa-envelope"></i>
+            </a>
+        </div>
+        <nav class="nav-menu">
             <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="blog.html" class="active">Blog</a></li>
-                <li><a href="contact.html">Contact</a></li>
+                <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="about.html"><i class="fas fa-user"></i> About Me</a></li>
+                <li><a href="resume.html"><i class="fas fa-file-alt"></i> Resume</a></li>
+                <li><a href="blog.html" class="active"><i class="fas fa-newspaper"></i> Articles</a></li>
+                <li><a href="contact.html"><i class="fas fa-envelope"></i> Contact</a></li>
             </ul>
         </nav>
-    </header>
-
-    <main class="blog-container">
-        <h1>Project Logs & Insights 📝</h1>
-        <p class="blog-subtitle">Documenting my creative workflow, technological challenges, and strategic solutions in digital media development.</p>
-
-        <div class="blog-grid">
-            
-            <article class="blog-card">
-                <div class="blog-meta">June 2026 | VR/AR Development</div>
-                <h2>Building Interactive VR/AR Applications via Unity</h2>
-                <p>In my recent immersive media projects, my main focus was to blueprint and deploy a seamless User Interface (UI) and User Experience (UX) flow within Unity. The core challenge revolved around ensuring digital interactions felt natural and intuitive for end-users.</p>
-                
-                <h3>💡 Problem-Solving & Innovation:</h3>
-                <p>By implementing a strict user-centered design methodology, I successfully optimized the UI/UX interaction flow. This ensured the application was not only technically stable but also market-ready and accessible to non-tech savvy users.</p>
-            </article>
-
-            <article class="blog-card">
-                <div class="blog-meta">May 2026 | 3D Animation</div>
-                <h2>Exploring 3D Production: From Hard-Surface Modeling to Rigging</h2>
-                <p>This project involved executing an end-to-end 3D production pipeline. Utilizing Autodesk Maya and Blender, I took charge of creating detailed 3D assets, character organic modeling, digital texturing, character rigging, and eventually generating realistic keyframe animations.</p>
-                
-                <h3>💡 Problem-Solving & Innovation:</h3>
-                <p>To overcome workflow bottlenecks, I leveraged insights gained from my industrial site visit to a professional 3D animation studio. I successfully integrated professional procedural texturing methods into my asset workflow, drastically reducing rendering time while maintaining high-fidelity visuals.</p>
-            </article>
-
+        <div class="sidebar-footer">
+            <p>&copy; 2026 NaqibahMedia.<br>Built for CSD34203.</p>
         </div>
-    </main>
+    </aside>
 
-    <footer>
-        <p>&copy; 2026 Nur Naqibah 'Adilah. Built with ❤️ for CSD34203.</p>
-    </footer>
+    <main class="main-content">
+        <section id="articles">
+            <h2 class="section-title">Articles & Insights</h2>
+            
+            <div class="articles-container">
+                
+                <details class="blog-card-dropdown">
+                    <summary class="dropdown-header">
+                        <div class="blog-meta">
+                            <span class="blog-date">JUNE 2026</span>
+                            <span class="blog-category">VR/AR PROJECT</span>
+                        </div>
+                        <h3 class="blog-title">
+                            Blueprint Alignment: Navigating Intuitive Interaction Design Inside Unity
+                            <span class="click-hint"><i class="fas fa-chevron-down"></i> Click to read detail</span>
+                        </h3>
+                        <p class="blog-excerpt">
+                            Developing immersive systems demands strict adherence to accessibility constraints. This article examines workflow strategies targeted towards refining functional layout workflows for native interface assets.
+                        </p>
+                        <div class="blog-strategy">
+                            <p>💡 <strong>Innovation Strategy:</strong> Combined custom viewport scaling matrices to ensure platform responsiveness.</p>
+                        </div>
+                    </summary>
+                    
+                    <div class="dropdown-detailed-content">
+                        <hr class="dropdown-divider">
+                        <h4>Full Article Analysis & Workflow</h4>
+                        <p>
+                            Developing immersive virtual and augmented reality systems demands strict adherence to accessibility constraints and intuitive user flows. Inside the Unity engine, achieving a fluid interface layout requires a deep integration between canvas event systems and user tracking coordinates.
+                        </p>
+                        <p>
+                            One of the critical challenges faced by immersive media developers is ensuring that user interfaces maintain responsive scaling metrics across various hardware viewports. By implementing customized viewport scaling matrices, digital layout components can seamlessly adjust their proportional dimensions without breaking the critical user experience path.
+                        </p>
+                        <p>
+                            Ultimately, modern prototyping toolkits inside Unity empower interaction designers to build efficient workflows. By aligning rigid structural components with flexible graphical nodes, developers can establish high-fidelity mockups that form the backbone of scalable immersive media pipelines.
+                        </p>
+                    </div>
+                </details>
+
+                <details class="blog-card-dropdown" style="margin-top: 30px;">
+                    <summary class="dropdown-header">
+                        <div class="blog-meta">
+                            <span class="blog-date">MAY 2026</span>
+                            <span class="blog-category">3D PRODUCTION</span>
+                        </div>
+                        <h3 class="blog-title">
+                            Pipeline Workflow: Asset Rigid Texturing and Mesh Consistency
+                            <span class="click-hint"><i class="fas fa-chevron-down"></i> Click to read detail</span>
+                        </h3>
+                        <p class="blog-excerpt">
+                            A procedural study detailing execution benchmarks over character topology mesh, skeletal constraint maps, and texture maps constructed within modern digital production engines.
+                        </p>
+                        <div class="blog-strategy">
+                            <p>💡 <strong>Innovation Strategy:</strong> Leveraged technical industrial visit insights to optimize real-time texture calculation nodes.</p>
+                        </div>
+                    </summary>
+                    
+                    <div class="dropdown-detailed-content">
+                        <hr class="dropdown-divider">
+                        <h4>Full Article Analysis & Workflow</h4>
+                        <p>
+                            In modern 3D production pipelines, maintaining consistent asset resolution and texture stability across different levels of detail (LOD) is paramount. This process requires clear protocols during the retopology and mesh refinement phases to eliminate unexpected distortion when importing assets into high-performance real-time renderers.
+                        </p>
+                        <p>
+                            During recent technical evaluations and industry observation workflows, benchmarking standards showed that mapping complex bone constraints and structural skeletal joints early prevents vertex weighting errors later during look-development procedures.
+                        </p>
+                        <p>
+                            By optimizing shader nodes and using precise texturing constants inside applications like Blender or Maya, artists can maintain topological consistency while reducing overhead on active game hardware.
+                        </p>
+                    </div>
+                </details>
+
+            </div>
+        </section>
+    </main>
 
 </body>
 </html>
