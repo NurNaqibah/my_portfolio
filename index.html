@@ -3,169 +3,775 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nur Naqibah 'Adilah | Home</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    <link rel="stylesheet" href="css/style.css">
+    <title>Nur Naqibah 'Adilah | Graphic & UI/UX Designer Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-primary: #F7F4EF;
+            --bg-secondary: #EFECE6;
+            --bg-card: #FFFFFF;
+            --text-dark: #1E1E1C;
+            --text-muted: #5C5A55;
+            --accent: #7A2E3A;
+            --accent-hover: #5E212B;
+            --border-color: #DCD6CC;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'DM Sans', sans-serif;
+            background-color: var(--bg-primary);
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+
+        h1, h2, h3, .serif {
+            font-family: 'Playfair Display', serif;
+        }
+
+        /* Navigation */
+        header {
+            position: sticky;
+            top: 0;
+            background-color: rgba(247, 244, 239, 0.92);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid var(--border-color);
+            z-index: 100;
+            padding: 1.2rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-weight: 700;
+            font-size: 1.3rem;
+            letter-spacing: 0.5px;
+            color: var(--text-dark);
+            text-decoration: none;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: var(--text-dark);
+            font-size: 0.95rem;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--accent);
+        }
+
+        /* Hero Section */
+        .hero {
+            padding: 5rem 5% 4rem;
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .badge {
+            display: inline-block;
+            background-color: var(--bg-secondary);
+            border: 1px solid var(--border-color);
+            padding: 0.4rem 1rem;
+            border-radius: 50px;
+            font-size: 0.85rem;
+            font-weight: 500;
+            letter-spacing: 1px;
+            margin-bottom: 1.2rem;
+            text-transform: uppercase;
+        }
+
+        .hero h1 {
+            font-size: clamp(2.5rem, 5vw, 4rem);
+            line-height: 1.1;
+            margin-bottom: 1rem;
+        }
+
+        .hero h2 {
+            font-family: 'DM Sans', sans-serif;
+            font-size: 1.25rem;
+            font-weight: 500;
+            color: var(--accent);
+            margin-bottom: 1.5rem;
+        }
+
+        .hero p {
+            color: var(--text-muted);
+            font-size: 1.05rem;
+            max-width: 540px;
+            margin-bottom: 2rem;
+        }
+
+        .btn-group {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            padding: 0.85rem 1.8rem;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 0.95rem;
+            transition: all 0.3s;
+            cursor: pointer;
+            border: none;
+        }
+
+        .btn-primary {
+            background-color: var(--text-dark);
+            color: #FFF;
+        }
+
+        .btn-primary:hover {
+            background-color: var(--accent);
+        }
+
+        .btn-outline {
+            background-color: transparent;
+            color: var(--text-dark);
+            border: 1px solid var(--text-dark);
+        }
+
+        .btn-outline:hover {
+            background-color: var(--bg-secondary);
+        }
+
+        .hero-image-wrapper {
+            position: relative;
+            background-color: var(--bg-secondary);
+            border: 1px solid var(--border-color);
+            border-radius: 16px;
+            padding: 1rem;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.05);
+        }
+
+        .hero-image-wrapper img {
+            width: 100%;
+            height: 400px;
+            object-fit: cover;
+            border-radius: 10px;
+            display: block;
+            background-color: #DCD6CC;
+        }
+
+        /* About & Skills Section */
+        .about-section {
+            background-color: var(--bg-secondary);
+            padding: 5rem 5%;
+            border-top: 1px solid var(--border-color);
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-header {
+            margin-bottom: 3rem;
+        }
+
+        .section-number {
+            font-size: 0.9rem;
+            font-weight: 700;
+            color: var(--accent);
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            display: block;
+            margin-bottom: 0.5rem;
+        }
+
+        .section-header h2 {
+            font-size: 2.5rem;
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1.3fr 1fr;
+            gap: 3rem;
+            align-items: start;
+        }
+
+        .about-text p {
+            margin-bottom: 1.2rem;
+            color: var(--text-muted);
+            font-size: 1.05rem;
+        }
+
+        .education-card {
+            background: var(--bg-card);
+            padding: 1.8rem;
+            border-radius: 12px;
+            border: 1px solid var(--border-color);
+        }
+
+        .education-card h3 {
+            font-size: 1.3rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .skills-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.6rem;
+            margin-top: 1.5rem;
+        }
+
+        .tag {
+            background-color: var(--bg-primary);
+            border: 1px solid var(--border-color);
+            padding: 0.4rem 0.9rem;
+            border-radius: 4px;
+            font-size: 0.85rem;
+            font-weight: 500;
+        }
+
+        /* Portfolio Work Section */
+        .work-section {
+            padding: 5rem 5%;
+        }
+
+        .filter-bar {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.75rem;
+            margin-bottom: 2.5rem;
+        }
+
+        .filter-btn {
+            background: transparent;
+            border: 1px solid var(--border-color);
+            padding: 0.6rem 1.3rem;
+            border-radius: 50px;
+            font-family: 'DM Sans', sans-serif;
+            font-size: 0.9rem;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.25s;
+            color: var(--text-dark);
+        }
+
+        .filter-btn:hover, .filter-btn.active {
+            background-color: var(--text-dark);
+            color: #FFF;
+            border-color: var(--text-dark);
+        }
+
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(330px, 1fr));
+            gap: 2rem;
+        }
+
+        .project-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            overflow: hidden;
+            transition: transform 0.3s, box-shadow 0.3s;
+            cursor: pointer;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .project-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.06);
+        }
+
+        .project-thumb {
+            width: 100%;
+            height: 220px;
+            background-color: var(--bg-secondary);
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .project-thumb img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .placeholder-art {
+            text-align: center;
+            padding: 1rem;
+            color: var(--text-muted);
+            font-size: 0.85rem;
+        }
+
+        .project-body {
+            padding: 1.5rem;
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .project-cat {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--accent);
+            font-weight: 700;
+            margin-bottom: 0.4rem;
+        }
+
+        .project-title {
+            font-size: 1.35rem;
+            margin-bottom: 0.6rem;
+        }
+
+        .project-desc {
+            font-size: 0.92rem;
+            color: var(--text-muted);
+            margin-bottom: 1.2rem;
+            flex-grow: 1;
+        }
+
+        .view-link {
+            font-size: 0.88rem;
+            font-weight: 700;
+            color: var(--text-dark);
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+        }
+
+        /* Modal Popup */
+        .modal {
+            display: none;
+            position: fixed;
+            inset: 0;
+            background: rgba(30, 30, 28, 0.75);
+            z-index: 1000;
+            align-items: center;
+            justify-content: center;
+            padding: 1.5rem;
+        }
+
+        .modal.open {
+            display: flex;
+        }
+
+        .modal-content {
+            background: var(--bg-primary);
+            max-width: 750px;
+            width: 100%;
+            border-radius: 14px;
+            padding: 2.5rem;
+            position: relative;
+            max-height: 90vh;
+            overflow-y: auto;
+            border: 1px solid var(--border-color);
+        }
+
+        .close-modal {
+            position: absolute;
+            top: 1.2rem;
+            right: 1.5rem;
+            font-size: 1.8rem;
+            background: none;
+            border: none;
+            cursor: pointer;
+            color: var(--text-dark);
+        }
+
+        /* Contact / Footer */
+        footer {
+            background-color: var(--text-dark);
+            color: var(--bg-primary);
+            padding: 4.5rem 5% 2.5rem;
+        }
+
+        .footer-grid {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 2rem;
+            padding-bottom: 3rem;
+            border-bottom: 1px solid rgba(255,255,255,0.15);
+        }
+
+        .footer-grid h2 {
+            font-size: 2.2rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .footer-bottom {
+            max-width: 1200px;
+            margin: 2rem auto 0;
+            display: flex;
+            justify-content: space-between;
+            font-size: 0.85rem;
+            color: #A8A39B;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        @media (max-width: 768px) {
+            .hero, .about-grid {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+            nav ul {
+                gap: 1rem;
+                font-size: 0.85rem;
+            }
+        }
+    </style>
 </head>
 <body>
 
-    <aside id="sidebar">
-        <img src="images/profile.jpeg" alt="Nur Naqibah 'Adilah" class="profile-img">
-        <h1>Nur Naqibah 'Adilah</h1>
-        
-        <div class="sidebar-social">
-            <a href="https://linkedin.com/in/naqibah-nasir" target="_blank" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-            <a href="https://instagram.com/username_awak" target="_blank" title="Instagram"><i class="fab fa-instagram"></i></a>
-            <a href="https://facebook.com/username_awak" target="_blank" title="Facebook"><i class="fab fa-facebook-f"></i></a>
-            <a href="mailto:nurnqbh@gmail.com" title="Email"><i class="fas fa-envelope"></i></a>
-        </div>
-
-        <nav class="nav-menu">
+    <!-- Header Navigation -->
+    <header>
+        <a href="#" class="logo">NAQIBAH 'ADILAH</a>
+        <nav>
             <ul>
-                <li><a href="index.html" class="active"><i class="fas fa-home"></i> Home</a></li>
-                <li><a href="about.html"><i class="fas fa-user"></i> About Me</a></li>
-                <li><a href="resume.html"><i class="fas fa-file-alt"></i> Resume</a></li>
-                <li><a href="blog.html"><i class="fas fa-newspaper"></i> Articles</a></li>
-                <li><a href="contact.html"><i class="fas fa-envelope"></i> Contact</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#work">My Work</a></li>
+                <li><a href="#contact">Contact</a></li>
             </ul>
         </nav>
+    </header>
 
-        <div class="sidebar-footer">
-            <p>&copy; 2026 NaqibahMedia.<br>Built for CSD34203.</p>
+    <!-- Hero Section -->
+    <section class="hero">
+        <div>
+            <span class="badge">Portfolio 2022 – 2026</span>
+            <h1>Nur Naqibah 'Adilah</h1>
+            <h2>Graphic Designer • UI/UX Designer • Digital Content Creator</h2>
+            <p>Dedicated to transforming creative concepts into functional designs that resonate with audiences. Eager to contribute my skills to a professional team while further honing my craft in a real-world environment.</p>
+            <div class="btn-group">
+                <a href="#work" class="btn btn-primary">Explore My Work</a>
+                <a href="#contact" class="btn btn-outline">Get In Touch</a>
+            </div>
         </div>
-    </aside>
+        <div class="hero-image-wrapper">
+            <img src="images/profile.jpeg" alt="Nur Naqibah 'Adilah" onerror="this.src='https://placehold.co/500x600/EFECE6/5C5A55?text=Letak+Gambar+Profil+Di+Sini'">
+        </div>
+    </section>
 
-    <main class="main-content">
-        
-        <section id="hero" class="hero-wrapper">
-            <h2>Nur Naqibah 'Adilah</h2>
-            <p>I am a final-year student majoring in <span>Informatics Media</span> at UniSZA.</p>
-            <div class="scroll-hint">
-                <p>Scroll Down to View Portfolio <i class="fas fa-chevron-down"></i></p>
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">01 / Introduction</span>
+                <h2>About Me</h2>
             </div>
-        </section>
-
-        <section id="portfolio-section">
-            <h2 class="section-title">My Creative Portfolio</h2>
-            
-            <div class="portfolio-container">
-                
-                <details class="portfolio-card-dropdown" open>
-                    <summary class="portfolio-summary-header">
-                        <div class="card-left-info">
-                            <span class="category-tag">DESIGN PORTFOLIO</span>
-                            <h3>UI/UX & Graphic Design</h3>
-                            <p class="click-to-toggle"><i class="fas fa-images"></i> Click to toggle work samples</p>
-                        </div>
-                        <i class="fas fa-chevron-down arrow-toggle"></i>
-                    </summary>
-                    <div class="portfolio-dropdown-content">
-                        <hr class="dropdown-divider">
-                        <div class="work-gallery">
-                            <div class="gallery-item">
-                                <img src="images/graphic1.jpg" alt="UI/UX Design Mockup 1">
-                                <p class="img-caption">Interface Mockup Design</p>
-                            </div>
-                            <div class="gallery-item">
-                                <img src="images/graphic2.jpg" alt="Graphic Design Poster">
-                                <p class="img-caption">Visual Poster Concept</p>
-                            </div>
-                            <div class="gallery-item">
-                                <img src="images/graphic3.jpg" alt="Logo Identity Design">
-                                <p class="img-caption">Brand Identity & Typography</p>
-                            </div>
-                        </div>
-                        <div class="canva-btn-wrapper">
-                            <a href="https://canva.link/ek7p2b76jgrfyhx" target="_blank" class="canva-site-btn">
-                                <i class="fas fa-external-link-alt"></i> View in Canva Site
-                            </a>
-                        </div>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p>Hi, I'm <strong>Nur Naqibah 'Adilah binti Mohd Nasir</strong>, a final-year student pursuing a <strong>Bachelor of Information Technology (Informatics Media) with Honours</strong> at Universiti Sultan Zainal Abidin (UniSZA).</p>
+                    <p>I have a deep passion for artistic and creative work. My expertise spans across crafting unique logo identities, designing intuitive UI/UX interfaces, web development, poster design, 3D modeling, and producing dynamic interactive content.</p>
+                    <div class="skills-tags">
+                        <span class="tag">UI/UX Design</span>
+                        <span class="tag">Website Design (HTML/CSS)</span>
+                        <span class="tag">Brand & Logo Identity</span>
+                        <span class="tag">Autodesk Maya (3D)</span>
+                        <span class="tag">Unity 3D & VR/AR</span>
+                        <span class="tag">Adobe Animate</span>
+                        <span class="tag">Canva & Poster Design</span>
                     </div>
-                </details>
-
-                <details class="portfolio-card-dropdown" style="margin-top: 25px;">
-                    <summary class="portfolio-summary-header">
-                        <div class="card-left-info">
-                            <span class="category-tag">3D PRODUCTION</span>
-                            <h3>3D Asset & Animation</h3>
-                            <p class="click-to-toggle"><i class="fas fa-cubes"></i> Click to view assets & video</p>
-                        </div>
-                        <i class="fas fa-chevron-down arrow-toggle"></i>
-                    </summary>
-                    <div class="portfolio-dropdown-content">
-                        <hr class="dropdown-divider">
-                        
-                        <div class="work-gallery">
-                            <div class="gallery-item">
-                                <img src="images/3d-asset1.jpg" alt="3D Modeling">
-                                <p class="img-caption">3D Modeling</p>
-                            </div>
-                            <div class="gallery-item">
-                                <img src="images/3d-asset2.jpg" alt="3D Animation">
-                                <p class="img-caption">3D Animation</p>
-                            </div>
-                        </div>
-
-                        <div class="video-embed-list" style="margin-top: 25px;">
-                            <div class="video-item">
-                                <p class="video-label"><i class="fab fa-youtube"></i> 3D Animation - Group Project:</p>
-                                <div class="video-responsive-container">
-                                    <iframe src="https://www.youtube.com/embed/KprxuE1EbSo" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-                                </div>
-                            </div>
-
-                            <div class="video-item" style="margin-top: 20px;">
-                                <p class="video-label"><i class="fab fa-youtube"></i> 3D Animation - Individual Project:</p>
-                                <div class="video-responsive-container">
-                                    <iframe src="https://www.youtube.com/embed/h8YMjNX1cws" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-                                </div>
-                            </div>
-                        </div>
-
-                    </div>
-                </details>
-
-                <details class="portfolio-card-dropdown" style="margin-top: 25px;">
-                    <summary class="portfolio-summary-header">
-                        <div class="card-left-info">
-                            <span class="category-tag">AUDIO TECHNOLOGY</span>
-                            <h3>Digital Audio & Technology</h3>
-                            <p class="click-to-toggle"><i class="fas fa-microphone-lines"></i> Click to view productions</p>
-                        </div>
-                        <i class="fas fa-chevron-down arrow-toggle"></i>
-                    </summary>
-                    <div class="portfolio-dropdown-content">
-                        <hr class="dropdown-divider">
-                        
-                        <div class="work-gallery">
-                            <div class="gallery-item" style="padding: 15px; text-align: left; background-color: rgba(0, 0, 0, 0.15);">
-                                <h4 style="color: #ffffff; font-size: 1.1rem; margin-bottom: 8px;"><i class="fas fa-users"></i> Group Project</h4>
-                                <p style="color: var(--text-gray); font-size: 0.85rem; margin-bottom: 15px;">Digital Audio production and multimedia technology assignment by our team.</p>
-                                <div class="canva-btn-wrapper" style="margin-top: 0;">
-                                    <a href="https://vt.tiktok.com/ZSxoFG3jo/" target="_blank" class="canva-site-btn" style="border-color: #00f2fe; color: #ffffff; background-color: rgba(0, 242, 254, 0.05);">
-                                        <i class="fab fa-tiktok" style="color: #00f2fe;"></i> Watch Group Video
-                                    </a>
-                                </div>
-                            </div>
-
-                            <div class="gallery-item" style="padding: 15px; text-align: left; background-color: rgba(0, 0, 0, 0.15);">
-                                <h4 style="color: #ffffff; font-size: 1.1rem; margin-bottom: 8px;"><i class="fas fa-user"></i> Individual Project</h4>
-                                <p style="color: var(--text-gray); font-size: 0.85rem; margin-bottom: 15px;">Solo Digital Audio technology submission showcasing audio editing skillsets.</p>
-                                <div class="canva-btn-wrapper" style="margin-top: 0;">
-                                    <a href="https://vt.tiktok.com/ZSxoYDAMD/" target="_blank" class="canva-site-btn" style="border-color: #fe0979; color: #ffffff; background-color: rgba(254, 9, 121, 0.05);">
-                                        <i class="fab fa-tiktok" style="color: #fe0979;"></i> Watch Solo Video
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-
-                    </div>
-                </details>
-
+                </div>
+                <div class="education-card">
+                    <span class="project-cat">Education & Background</span>
+                    <h3>Universiti Sultan Zainal Abidin (UniSZA)</h3>
+                    <p style="color: var(--text-muted); font-size: 0.95rem; margin-bottom: 1rem;">Bachelor of Information Technology (Informatics Media) with Honours • 2022 – 2026</p>
+                    <hr style="border: none; border-top: 1px solid var(--border-color); margin: 1rem 0;">
+                    <p style="font-size: 0.9rem;"><strong>Final Year Project (FYP 2026):</strong><br>AR SirahLearn — Augmented Reality Islamic Educational Mobile Application.</p>
+                </div>
             </div>
-        </section>
+        </div>
+    </section>
 
-    </main>
+    <!-- Work Section -->
+    <section id="work" class="work-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">02 / Table of Contents</span>
+                <h2>Selected Works</h2>
+            </div>
 
+            <!-- Category Filter Buttons -->
+            <div class="filter-bar">
+                <button class="filter-btn active" data-filter="all">All Projects (16)</button>
+                <button class="filter-btn" data-filter="website">01. Website Design</button>
+                <button class="filter-btn" data-filter="logo">02. Logo Design</button>
+                <button class="filter-btn" data-filter="uiux">03. UI/UX Design</button>
+                <button class="filter-btn" data-filter="poster">04. Poster Design</button>
+                <button class="filter-btn" data-filter="3d">05. 3D Modeling (4)</button>
+            </div>
+
+            <!-- Projects Grid -->
+            <div class="projects-grid" id="projectsGrid"></div>
+        </div>
+    </section>
+
+    <!-- Contact / Footer -->
+    <footer id="contact">
+        <div class="footer-grid">
+            <div>
+                <h2>Let's Create Something Meaningful.</h2>
+                <p style="color: #D2CEC6;">Open for opportunities in UI/UX Design, Graphic Design, and Digital Content Creation.</p>
+            </div>
+            <div>
+                <a href="mailto:nurnqbh@gmail.com" class="btn" style="background: var(--bg-primary); color: var(--text-dark);">Send an Email</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <span>© 2026 Nur Naqibah 'Adilah binti Mohd Nasir. All rights reserved.</span>
+            <span>Informatics Media • UniSZA</span>
+        </div>
+    </footer>
+
+    <!-- Modal for Project Details -->
+    <div class="modal" id="projectModal">
+        <div class="modal-content">
+            <button class="close-modal" id="closeModal">×</button>
+            <span class="project-cat" id="modalCat">Category</span>
+            <h2 id="modalTitle" style="font-size: 2rem; margin-bottom: 1rem;">Project Title</h2>
+            <div id="modalImageContainer" style="margin-bottom: 1.5rem; border-radius: 8px; overflow: hidden; border: 1px solid var(--border-color);"></div>
+            <p id="modalDesc" style="color: var(--text-muted); margin-bottom: 1.5rem; font-size: 1.05rem;"></p>
+            <div style="background: var(--bg-secondary); padding: 1rem 1.2rem; border-radius: 8px;">
+                <strong>Tools & Highlights:</strong>
+                <p id="modalTools" style="font-size: 0.92rem; color: var(--text-muted); margin-top: 0.3rem;"></p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Data semua 16 projek dari PDF portfolio awak (termasuk 4 pecahan 3D Modeling)
+        const projects = [
+            {
+                id: 1,
+                category: "website",
+                catLabel: "Website Design",
+                title: "Doughnuts Store Website",
+                desc: "A user-centric web interface design for 'Doughnuts Store', focusing on a clean, appetizing aesthetic with warm typography and clear product displays.",
+                tools: "HTML, CSS, UI Layout Design, Food Visual Curation",
+                image: "images/doughnuts-web.jpg"
+            },
+            {
+                id: 2,
+                category: "website",
+                catLabel: "Website Design",
+                title: "Personal Portfolio Web",
+                desc: "Developed a portfolio website as a project for the Software Development subject, showcasing projects, skills, and personal work in a clean and user-friendly interface.",
+                tools: "HTML5, CSS3, Responsive Web Design",
+                image: "images/portfolio-web.jpg"
+            },
+            {
+                id: 3,
+                category: "logo",
+                catLabel: "Logo Design",
+                title: "PERSIS UniSZA Logo & Apparel",
+                desc: "Developed as a formal submission for the Pertubuhan Sukarelawan Siswa UniSZA (PERSIS) apparel and emblem design competition featuring geometric origami bird symbolism.",
+                tools: "Vector Branding, Apparel Mockup, Canva / Illustrator",
+                image: "images/persis-logo.jpg"
+            },
+            {
+                id: 4,
+                category: "logo",
+                catLabel: "Logo Design",
+                title: "Doughnuts Store Brand Logo",
+                desc: "Brand identity and circular badge logo created for Doughnuts Store Pastry, pairing playful pastry illustration with warm appetizing colors.",
+                tools: "Brand Identity, Typography, Vector Illustration",
+                image: "images/doughnuts-logo.jpg"
+            },
+            {
+                id: 5,
+                category: "logo",
+                catLabel: "Logo Design",
+                title: "AR SirahLearn App Logo",
+                desc: "Official icon and logo for my Final Year Project (FYP), combining Augmented Reality technology with interactive Islamic learning ('Kenali Barang Nabi Muhammad SAW').",
+                tools: "App Icon Design, Visual Identity",
+                image: "images/sirahlearn-logo.jpg"
+            },
+            {
+                id: 6,
+                category: "logo",
+                catLabel: "Logo Design",
+                title: "Game: Run, Little Mouse! Logo",
+                desc: "Vibrant, playful title logo designed for a 3D adventure game project, capturing an energetic and family-friendly gaming theme.",
+                tools: "Game Typography, Custom Illustration",
+                image: "images/mouse-logo.jpg"
+            },
+            {
+                id: 7,
+                category: "uiux",
+                catLabel: "UI/UX Design",
+                title: "AR SirahLearn Mobile App UI/UX",
+                desc: "Part of my Final Year Project (FYP), focusing on a simple, interactive, and child-friendly mobile interface featuring AR Scanning, 16 historical items exploration, and interactive quizzes.",
+                tools: "Mobile UI/UX, Vuforia AR Integration, Interactive Quiz Flow",
+                image: "images/sirahlearn-ui.jpg"
+            },
+            {
+                id: 8,
+                category: "uiux",
+                catLabel: "UI/UX Design",
+                title: "Game: Run, Little Mouse! UI/UX",
+                desc: "Designed the landscape game UI/UX including main menu, HUD counters, settings, and win/lose states for a smooth and engaging player experience.",
+                tools: "Game HUD Design, Landscape Wireframing",
+                image: "images/mouse-ui.jpg"
+            },
+            {
+                id: 9,
+                category: "uiux",
+                catLabel: "UI/UX Design",
+                title: "Game: Legend of Sarawak",
+                desc: "An interactive educational game inspired by the legends and cultural heritage of Sarawak, combining digital storytelling, flashcards, maze puzzles, and cultural quizzes.",
+                tools: "Adobe Animate, Interactive Storytelling, Educational Game UI",
+                image: "images/sarawak-game.jpg"
+            },
+            {
+                id: 10,
+                category: "uiux",
+                catLabel: "UI/UX Design",
+                title: "Kid Express Booking App",
+                desc: "A school bus booking mobile platform focused on providing a simple, safe, and user-friendly experience for parents and students, complete with seat selection and live route map.",
+                tools: "Mobile App Prototyping, User Flow Design, Booking System UI",
+                image: "images/kid-express.jpg"
+            },
+            {
+                id: 11,
+                category: "poster",
+                catLabel: "Poster Design",
+                title: "Surviving a Warming World (VR Poster)",
+                desc: "Academic showcase poster for ITM 24003 Virtual Reality project exploring climate change and environmental challenges through an immersive VR experience.",
+                tools: "Unity 3D, XR Interaction Toolkit, Canva, Layout Design",
+                image: "images/vr-poster.jpg"
+            },
+            {
+                id: 12,
+                category: "poster",
+                catLabel: "Poster Design",
+                title: "AR SirahLearn FYP Showcase Poster 2026",
+                desc: "Official competition poster for the Faculty of Informatics and Computing Final Year Project Showcase 2026, presenting the ADDIE methodology, framework, and results.",
+                tools: "Information Design, Infographic Layout, Academic Presentation",
+                image: "images/fyp-poster.jpg"
+            },
+            {
+                id: 13,
+                category: "3d",
+                catLabel: "3D Modeling",
+                title: "3D Modeling: Traditional Malay Village",
+                desc: "A 3D modeling project depicting a traditional village environment, featuring paddy fields, traditional wooden houses, a bullock cart, and a small hut.",
+                tools: "Autodesk Maya, Environment Modeling, Lighting & Rendering",
+                image: "images/3d-village.jpg"
+            },
+            {
+                id: 14,
+                category: "3d",
+                catLabel: "3D Modeling",
+                title: "3D Modeling: AR SirahLearn Models",
+                desc: "Created historical 3D artifact models for my Final Year Project (FYP), AR SirahLearn, using Autodesk Maya for integration into the Augmented Reality application.",
+                tools: "Autodesk Maya, Low-Poly Optimization, AR Asset Integration",
+                image: "images/3d-sirahlearn.jpg"
+            },
+            {
+                id: 15,
+                category: "3d",
+                catLabel: "3D Modeling",
+                title: "3D Modeling: Arabic Raya Cookies",
+                desc: "A 3D modeling project featuring traditional Arabic Suji cookies, created using Autodesk Maya with detailed surface modeling and realistic food texturing.",
+                tools: "Autodesk Maya, Detailed Texturing, Studio Lighting",
+                image: "images/3d-cookies.jpg"
+            },
+            {
+                id: 16,
+                category: "3d",
+                catLabel: "3D Modeling",
+                title: "Other 3D Modeling Projects",
+                desc: "A collection of diverse 3D modeling projects created using Autodesk Maya, showcasing architectural structures, interior rooms, vehicles, and experimental props.",
+                tools: "Autodesk Maya, 3D Props & Interior Modeling, Wireframe & Shading",
+                image: "images/3d-others.jpg"
+            }
+        ];
+
+        const grid = document.getElementById('projectsGrid');
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const modal = document.getElementById('projectModal');
+        const closeModal = document.getElementById('closeModal');
+
+        function renderProjects(filter = 'all') {
+            grid.innerHTML = '';
+            const filtered = filter === 'all' ? projects : projects.filter(p => p.category === filter);
+
+            filtered.forEach(project => {
+                const card = document.createElement('div');
+                card.className = 'project-card';
+                card.innerHTML = `
+                    <div class="project-thumb">
+                        <img src="${project.image}" alt="${project.title}" onerror="this.parentElement.innerHTML='<div class=\\'placeholder-art\\'><strong>${project.title}</strong><br>Simpan gambar di: <code>${project.image}</code></div>'">
+                    </div>
+                    <div class="project-body">
+                        <span class="project-cat">${project.catLabel}</span>
+                        <h3 class="project-title">${project.title}</h3>
+                        <p class="project-desc">${project.desc}</p>
+                        <span class="view-link">View Project Details →</span>
+                    </div>
+                `;
+                card.addEventListener('click', () => openProjectModal(project));
+                grid.appendChild(card);
+            });
+        }
+
+        function openProjectModal(project) {
+            document.getElementById('modalCat').textContent = project.catLabel;
+            document.getElementById('modalTitle').textContent = project.title;
+            document.getElementById('modalDesc').textContent = project.desc;
+            document.getElementById('modalTools').textContent = project.tools;
+            document.getElementById('modalImageContainer').innerHTML = `
+                <img src="${project.image}" alt="${project.title}" style="width:100%; max-height:380px; object-fit:cover; display:block;" onerror="this.parentElement.style.display='none'">
+            `;
+            document.getElementById('modalImageContainer').style.display = 'block';
+            modal.classList.add('open');
+        }
+
+        closeModal.addEventListener('click', () => modal.classList.remove('open'));
+        modal.addEventListener('click', (e) => {
+            if (e.target === modal) modal.classList.remove('open');
+        });
+
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterBtns.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                renderProjects(btn.dataset.filter);
+            });
+        });
+
+        // Initial render
+        renderProjects();
+    </script>
 </body>
 </html>
